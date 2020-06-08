@@ -1,4 +1,3 @@
-# First time setup
 Here i will (hopefully) show you how to get everything ready, so you can edit the CSS in your discord client.
 I will link to some images, which may help you if you dont know exactly what to do but i'll try to do my best to explain it clearly in text.
 
