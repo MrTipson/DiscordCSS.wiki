@@ -40,11 +40,13 @@ example: [image](https://camo.githubusercontent.com/aeafb97d2588fc0bc80d2f6e7614
 They both work just the same: ([custom path](https://camo.githubusercontent.com/51fdad6ab0eba1480d28473972144771a1a7ad79/68747470733a2f2f696d6775722e636f6d2f70694e54475a732e706e67))
 ([default](https://camo.githubusercontent.com/7e3c32c564f1cf44524a55f2e20e9ba92086c9f8/68747470733a2f2f696d6775722e636f6d2f7253656b445a5a2e706e67))\
 I use the default path, because my text editor remembers recent files so there is no need for accessibility. There is also the option of a shortcut.
-![Imgur](https://imgur.com/piNTGZs.png)
 
 ### My stylesheets
-Each of my stylesheets is modular, so you can pick and choose what you want. All that you need is the main one (**discord-custom.css**), which has all of the variable names (that you can change if you wish to). Accessing local files is a security risk and therefore disabled so all that is allowed are web files.
+Each of my stylesheets is modular, so you can pick and choose what you want. All that you need is the main one (**discord-custom.css**), which has all of the variables.
 
 I will be trying to set up direct links to github but for now the stylesheets are:
-- ``
-- ``
+- `https://cu-zn.ga/public/DiscordCSS/discord-custom.css`
+- `https://cu-zn.ga/public/DiscordCSS/theme.css`
+- `https://cu-zn.ga/public/DiscordCSS/layout.css`
+
+*accessing local files is forbidden due to security. if you wish to make sure that the files dont change combine all of them a single file*
