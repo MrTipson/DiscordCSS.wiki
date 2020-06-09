@@ -44,7 +44,7 @@ I use the default path, because my text editor remembers recent files so there i
 Each of my stylesheets is modular, so you can pick and choose what you want. All that you need is the main one (**discord-custom.css**), which has all of the variables.
 
 I will be trying to set up direct links to github but for now the stylesheets are:
-- `https://cdn.jsdelivr.net/gh/mrtipson/discordcss@HEAD/theme.css`
-- `https://cdn.jsdelivr.net/gh/mrtipson/discordcss@HEAD/layout.css`
+- `https://cdn.jsdelivr.net/gh/mrtipson/discordcss@master/theme.css`
+- `https://cdn.jsdelivr.net/gh/mrtipson/discordcss@master/layout.css`
 
 *Modern browsers disallow opening links of files that are saved locally, so to use the css theme, you have to link to an externally hosted file (like what do with jsdeliver).*
