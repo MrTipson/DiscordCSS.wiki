@@ -47,4 +47,4 @@ I will be trying to set up direct links to github but for now the stylesheets ar
 - `https://cdn.jsdelivr.net/gh/mrtipson/discordcss@HEAD/theme.css`
 - `https://cdn.jsdelivr.net/gh/mrtipson/discordcss@HEAD/layout.css`
 
-*accessing local files is forbidden due to security. if you wish to make sure that the files dont change combine all of them a single file*
+*Modern browsers disallow opening links of files that are saved locally, so to use the css theme, you have to link to an externally hosted file (like what do with jsdeliver).*
