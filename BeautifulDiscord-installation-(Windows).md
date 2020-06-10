@@ -1,4 +1,4 @@
-This guide shows you how to get everything ready, so you can edit the CSS in your discord client.
+This guide shows you how to get everything ready, so you can edit the CSS in your discord client (not the browser).
 The images aren't integral to the guide but can provide extra clarity if needed.
 
 ### Python installation (if you don't have it yet)
@@ -32,7 +32,7 @@ Now open a terminal window in that directory either by:
 
 ## Execution
 
-**Every time** you run the script, Discord **has** to be open.
+**Every time** you run the script, Discord **has** to be open. The script will also close and relaunch discord.
 
 `beautifuldiscord`\
 By default, the css file will end up within the discord installation\
@@ -43,6 +43,8 @@ A **custom path** can be set with the --css flag\
 `beautifuldiscord --css <path to the css file>`\
 example: [image](https://camo.githubusercontent.com/007c12f21732116017416e8286ba467e52eb7c03/68747470733a2f2f696d6775722e636f6d2f4c6237476650382e706e67)\
 *be careful - moving/deleting/renaming the file will disable the css*
+
+Every time the file is edited, you will have to log in again the next time Discord is opened.
 
 ## Extra
 
@@ -55,4 +57,5 @@ where the path is formatted with double slashes (example: `C:\\Users\\MrTipson\\
 #### Removing the injection
 
 In the same way you started the beautifuldiscord script, run\
-`beautifuldiscord --revert`
+`beautifuldiscord --revert`\
+Discord won't relaunch automatically after doing this.
