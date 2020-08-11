@@ -36,6 +36,7 @@ The python script used to inject CSS is called **BeautifulDiscord**. If you wish
 
 <details>
 <summary>The other pip way</summary>
+
 > Install psutil (`pip install psutil`)
 
 > Download the latest version of the beautifuldiscord repository ([link](https://github.com/leovoel/BeautifulDiscord/archive/master.zip)).
