@@ -1,42 +1,31 @@
 ## base.css
 `https://mrtipson.github.io/DiscordCSS/banter.css`\
 The core stylesheet to any of my other themes.
-<details>
- <summary>Image</summary>
  
- ![Dark](https://i.imgur.com/12BIQ9k.png)
- ![Light](https://i.imgur.com/BF8gmbI.png)
-</details>
+ <img src="https://i.imgur.com/12BIQ9k.png" width="40%">
+ <img src="https://i.imgur.com/BF8gmbI.png" width="40%">
 
 ## candy-land.css
 `https://mrtipson.github.io/DiscordCSS/candy-land.cs`\
 A theme centered around rounded edges, compartmentalised feel and translucent backgrounds.
-<details>
- <summary>Image</summary>
- 
- ![Dark](https://i.imgur.com/UG1WMs7.png)
- ![Light](https://i.imgur.com/fT6Eomk.png)
+
+ <img src="https://i.imgur.com/UG1WMs7.png" width="40%">
+ <img src="https://i.imgur.com/fT6Eomk.png" width="40%">
+
  (the screenshot is from the premade stylesheet for the theme - things dont look well with default values)
-</details>
 
 ## server-bar.css
 `https://mrtipson.github.io/DiscordCSS/server-bar.css`\
 Move your servers to the top of the screen.
-<details>
- <summary>Image</summary>
  
- ![Server-bar](https://i.imgur.com/5e3Hqee.png)
-</details>
+ <img src="https://i.imgur.com/5e3Hqee.png" width="40%">
 
 ## server-folders.css
 `https://mrtipson.github.io/DiscordCSS/server-folders.css`\
 Servers in a folder no longer display as a row, but pop out as a folder.
-<details>
- <summary>Image</summary>
- 
- ![Server folders](https://i.imgur.com/OFLLMwL.png)
- ![Server folders - with server bar](https://i.imgur.com/F4xdPX9.png)
-</details>
+
+ <img src="https://i.imgur.com/OFLLMwL.png" width="40%">
+ <img src="https://i.imgur.com/F4xdPX9.png" width="40%">
 
 ## reverse-chat.css
 `https://mrtipson.github.io/DiscordCSS/reverse-chat.css`\
@@ -44,11 +33,8 @@ Latest messages are on top.\
 **! Janky implementation**\
 *(Flex direction didnt work out well so I used transforms. Makes scrolling go the wrong way.)*\
 **! Compact messages almost obligatory**
-<details>
- <summary>Image</summary>
- 
- ![Reverse chat](https://i.imgur.com/trhkOS0.png)
-</details>
+
+ <img src="https://i.imgur.com/trhkOS0.png" width="40%">
 
 ## banter.css
 `https://mrtipson.github.io/DiscordCSS/banter.css`\
