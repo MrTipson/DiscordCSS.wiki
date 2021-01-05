@@ -14,6 +14,12 @@ A theme centered around rounded edges, compartmentalised feel and translucent ba
 
  (the screenshot is from the premade stylesheet for the theme - things dont look well with default values)
 
+## channel-sidebar-utils.css
+`https://mrtipson.github.io/DiscordCSS/channel-sidebar-utils.css`\
+Smaller addon that styles the left sidebar (server channels).
+
+ <img src="https://i.imgur.com/L4befo8.gif" width="30%">
+
 ## server-bar.css
 `https://mrtipson.github.io/DiscordCSS/server-bar.css`\
 Move your servers to the top of the screen.
